@@ -22,6 +22,7 @@ src/photos/
 .vscode/
 electron/native/
 native/smtc-bridge/target/
+native/rust-shell/target/
 
 native/audio-output/build/
 build/webview2-signin/
